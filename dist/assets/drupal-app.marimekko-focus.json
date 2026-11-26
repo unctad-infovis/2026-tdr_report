@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "title": "Trade and Development Report 2026 – Who captures the value of an AI server rack?",
+  "index": "../marimekko-focus.html",
+  "container": "<div id=\"app-root-2026-tdr_report-marimekko-focus\" class=\"app-root-2026-tdr_report\">Loading...</div>",
+  "script_type": "module",
+  "js": [
+    "../js/2026-tdr_report.marimekko-focus.min.js"
+  ],
+  "css": [
+    "font/fonts.css",
+    "../css/2026-tdr_report.min.css"
+  ],
+  "thumbnail": "img/2026-tdr_report_chapter1_square.webp",
+  "version": "3"
+}
