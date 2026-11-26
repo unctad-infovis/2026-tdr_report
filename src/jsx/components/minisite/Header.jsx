@@ -30,7 +30,7 @@ function Header({ bg_image_url, chapters, full_report_url, overview_image_url, o
             <ButtonAnchor className="full_report" url={full_report_url} text="Full report" />
             <ButtonAnchor url={'.anchor_videos'} text="Videos" />
             <ButtonAnchor url={'.anchor_podcasts'} text="Podcasts" />
-            <ButtonAnchor url={'.anchor_press'} text="Press" />
+            <ButtonAnchor url={'#anchor_press'} text="Press" />
             <ButtonAnchor url={'.anchor_fdi_explorer'} text="FDI Explorer" />
           </div>
           <div className="container_chapters_navigation">

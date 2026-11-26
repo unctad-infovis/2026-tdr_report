@@ -47,7 +47,7 @@ function Footer({ content = {}, reportUrl = '' }) {
           <div className="footer_element">
             <div className="footer_content">
               {video_url && (
-                <>
+                <div className="anchor_videos">
                   <h3>Watch the video report</h3>
                   <VideoEmbed title={video_title || 'Video'} url={video_url} />
                   {languageLinks.length > 0 && (
@@ -60,10 +60,10 @@ function Footer({ content = {}, reportUrl = '' }) {
                       ))}
                     </p>
                   )}
-                </>
+                </div>
               )}
               {pressVideos.length > 0 && (
-                <section className="anchor_press press_conference" aria-labelledby="press-conference-heading">
+                <section className="press_conference" aria-labelledby="press-conference-heading">
                   <h3 id="press-conference-heading">Watch the press conference</h3>
                   <div className="press_video_grid">
                     {pressVideos.map(video => <PressVideo key={video.url} {...video} />)}
